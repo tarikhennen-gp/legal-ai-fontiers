@@ -6,7 +6,7 @@ Legal AI frontiers: what 55 EU competition law firms and economic consultancies 
 - `docs/data/answers.csv`: every answer by firm, with its source.
 - `docs/data/tools.csv`: every AI tool, with its sources.
 
-This is a preview, edition of 25 December 2026. Send corrections, with a link to a public source, to thennen@geradinpartners.com. "Not found" means that nothing was found in public, not that a firm has no rules. Not legal advice.
+Edition of 25 December 2026. Website: https://tarikhennen-gp.github.io/legal-ai-frontiers/ Send corrections, with a link to a public source, to thennen@geradinpartners.com. "Not found" means that nothing was found in public, not that a firm has no rules. Not legal advice.
 
 ## Publisher and editor
 
