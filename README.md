@@ -6,7 +6,7 @@ Law firm AI stacks: what 55 EU competition law firms and economic consultancies 
 - `docs/data/answers.csv`: every answer by firm, with its source.
 - `docs/data/tools.csv`: every AI tool, with its sources.
 
-This is a preview, edition of 25 December 2026. The contact address for corrections still has to be added. "Not found" means that nothing was found in public, not that a firm has no rules. Not legal advice.
+This is a preview, edition of 25 December 2026. Send corrections, with a link to a public source, to thennen@geradinpartners.com. "Not found" means that nothing was found in public, not that a firm has no rules. Not legal advice.
 
 ## Publisher and editor
 
