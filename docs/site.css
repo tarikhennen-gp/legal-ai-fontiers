@@ -95,3 +95,10 @@ body>footer p{max-width:80ch}
 .home .tb h2{font-size:18px;letter-spacing:0;margin:0 0 14px;max-width:none}.tr{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 44px;gap:16px;align-items:center;min-height:48px;text-decoration:none;font-size:17px}.tr .b{height:26px;background:#ffffff26}.tr .b i{display:block;height:100%;background:#fff}.tr b{font-size:28px;line-height:1;font-weight:700;text-align:end}.tr.k .b i{background:#ffdf6b}.sky .tr.k{color:#ffdf6b}.tr:hover span:first-child{text-decoration:underline;text-underline-offset:4px}.tb p{font-size:14px;margin:14px 0 0}
 @media(max-width:900px){.sky .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.tr{grid-template-columns:minmax(0,118px) minmax(0,1fr) 34px;gap:10px;font-size:15px;line-height:1.2}.tr b{font-size:23px}}
 @media(min-width:1081px){.tr{grid-template-columns:200px minmax(0,1fr) 44px}.tr span:first-child{white-space:nowrap}.sky .pf{font-size:15px}}
+/* Who is speaking */
+.by{font-size:14px;color:var(--mute);white-space:nowrap}.wf{margin-block:26px 6px}.wf>p:first-child{font-weight:600;margin-bottom:0}.wf .small{min-height:22px;margin:0}
+.ow{background:var(--panel);border:1px dotted var(--mute)}.key span:has(.ow){display:none}.key.on span:has(.ow){display:inline}.heat .out{background:var(--panel)!important;border:1px dotted var(--mute)}.heat .out b{visibility:hidden}
+.bars .b,.tr .b{display:flex}.bars .o{background:var(--s2)}.tr .b .o{background:#a9bbfb}
+.home .tb .kb{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 10px;max-width:none}.kb i{display:inline-block;width:14px;height:14px;background:#fff;margin-inline-end:7px;vertical-align:-2px}.kb .o{background:#a9bbfb}
+@media(forced-colors:active){.bars i,.tr i,.kb i{forced-color-adjust:none}}
+@media(min-width:701px){.srcs td:last-child,.srcs td:nth-last-child(2){white-space:nowrap}}

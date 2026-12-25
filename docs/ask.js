@@ -1,7 +1,7 @@
 {const $=i=>document.getElementById(i),D=JSON.parse($('qd').textContent),L=[...$('qo').children],s=$('qf'),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
 const count=()=>{const n=L.filter(l=>l.querySelector('input').checked).length;$('qn').textContent=n===1?'1 question selected':n+' questions selected';$('qc').disabled=!n;$('qm').textContent='';$('qt').hidden=true};
 const show=()=>{const f=D[s.value];L.forEach((l,i)=>{const a=f&&f.a[i],p=l.querySelector('.qp');p.replaceChildren();l.querySelector('input').checked=!a||a[0]<2;l.classList.toggle('done',!!a&&a[0]===2);if(!a)return;
- if(a[3]){p.append(el('b','','What it says in public: '),a[1]+' ');const k=el('a','',a[2]);k.href=a[3];k.rel='noopener';p.append(k)}else p.append(el('span','tag '+(a[0]?'m':'n'),a[0]?a[1]:'Nothing found in public'))});
+ if(a[3]){p.append(el('b','','What it says in public: '),a[1]+' ');const k=el('a','',a[2]);k.href=a[3];k.rel='noopener';p.append(el('span','by',a[4]+':'),' ',k)}else p.append(el('span','tag '+(a[0]?'m':'n'),a[0]?a[1]:'Nothing found in public'))});
  $('ql').hidden=!f;if(f)$('ql').href='firms/'+s.value+'.html';count()};
 const text=()=>{const f=D[s.value],r=L.map((l,i)=>[l,i]).filter(([l])=>l.querySelector('input').checked);return(f?`Questions for ${f.n} about its use of AI`:'Questions about your use of AI')+'\n\n'+r.map(([l,i],n)=>`${n+1}. ${l.querySelector('label span').textContent}`+(f&&f.a[i][3]?`\n   Your public statement, in summary: ${f.a[i][1]} (${f.a[i][3]}) Is this current, and does it apply to our matters?`:'')).join('\n\n')+'\n'};
 s.addEventListener('change',()=>{history.replaceState(null,'',s.value?'#'+s.value:location.pathname);show()});$('qo').addEventListener('change',count);
