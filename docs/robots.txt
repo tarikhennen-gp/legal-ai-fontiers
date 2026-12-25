@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarikhennen-gp.github.io/legal-ai-frontiers/sitemap.xml
