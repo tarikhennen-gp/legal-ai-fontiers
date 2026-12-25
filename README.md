@@ -1,4 +1,4 @@
-# legal-ai-fontiers
+# legal-ai-frontiers
 
 Law firm AI stacks: what 55 EU competition law firms and economic consultancies say in public about their own AI use, with a link to each source.
 
