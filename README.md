@@ -1,6 +1,6 @@
-# legal-ai-frontiers
+# Legal AI frontiers
 
-Law firm AI stacks: what 55 EU competition law firms and economic consultancies say in public about their own AI use, with a link to each source.
+Legal AI frontiers: what 55 EU competition law firms and economic consultancies say in public about their own AI use, with a link to each source.
 
 - `docs/`: the website, as plain HTML, CSS and JavaScript. Open `docs/index.html` in a browser.
 - `docs/data/answers.csv`: every answer by firm, with its source.
